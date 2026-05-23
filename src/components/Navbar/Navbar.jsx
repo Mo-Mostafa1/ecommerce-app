@@ -1,6 +1,5 @@
 import React from 'react'
 import {  NavLink, useNavigate } from 'react-router-dom'
-import Found from '../../assets/img/logo.png'
 import { useContext } from 'react';
 import { UserContext } from '../../Context/userContext';
 import { CartContext } from '../../Context/CartContext';
@@ -55,7 +54,7 @@ export default function Navbar() {
 
                     <li className="nav-item pe-3 fw-bold"> <NavLink to={'/products'} className="nav-link " >Products</NavLink> </li>
 
-                    <li className="nav-item pe-2 fw-bold"> <NavLink to={'prands'} className="nav-link " >Brands</NavLink> </li>
+                    <li className="nav-item pe-2 fw-bold"> <NavLink to={'/brands'} className="nav-link " >Brands</NavLink> </li>
                     </ul>
               ): null
             }
@@ -67,7 +66,7 @@ export default function Navbar() {
         {
           !isLogin? 
           <>
-                  <li className="nav-item">  <NavLink to={'login'} className="nav-link active text-dark fw-bold" aria-current="page" >login <i class="fa-solid fa-right-to-bracket fa-flip-horizontal"></i></NavLink> </li>
+                  <li className="nav-item">  <NavLink to={'/login'} className="nav-link active text-dark fw-bold" aria-current="page" >login <i class="fa-solid fa-right-to-bracket fa-flip-horizontal"></i></NavLink> </li>
 
                  <li className="nav-item">  < NavLink to={'/register'} className="nav-link text-dark fw-bold" >register</NavLink> </li>
           </>
