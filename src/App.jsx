@@ -31,12 +31,12 @@ function App() {
           { index:true , element:<ProdectedRoutes><Products/></ProdectedRoutes> },
           { path:'products', element:<ProdectedRoutes><Products/></ProdectedRoutes> },
           { path:'cart' , element:<ProdectedRoutes><Cart/></ProdectedRoutes> },
-          { path:'allorders' , element:<ProdectedRoutes><AllOrders/></ProdectedRoutes> },
           { path:'brands' , element:<ProdectedRoutes><Brands/></ProdectedRoutes> },
           { path:'chackout/:cartId' , element:<ProdectedRoutes><ChackOut/></ProdectedRoutes> },
           { path:'login' , element:<Login/> },
           { path:'register' , element:<Register/> },
           { path:'productDetails/:id' , element:<ProdectedRoutes><ProductDetails/></ProdectedRoutes> },
+          { path:'allorders' , element:<AllOrders/>,},
           { path:'*' , element:<Notfound/> }
         ]
       }

@@ -31,13 +31,13 @@ export default function ChackOut() {
         {
           
           headers : headers ,
-          params : {url:'http://localhost:5173'}
+          params : {url:'https://Mo-Mostafa1.github.io/ecommerce-app'}
           
         }
       )
       
      
-       .then((response)=>{console.log('response',response)
+       .then((response)=>{response
 
         location.href=response.data.session.url ;
        })

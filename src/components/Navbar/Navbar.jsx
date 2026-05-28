@@ -44,7 +44,7 @@ export default function Navbar() {
                 </button>
 
           
-            <div className="collapse navbar-collapse" id="navbarSupportedContent">
+            <div className="collapse navbar-collapse bg-dark-subtle ps-2 rounded-2" id="navbarSupportedContent">
              
                               {
                                 isLogin? (
@@ -61,7 +61,7 @@ export default function Navbar() {
              
               
               </div>
-         <div className="collapse navbar-collapse" id="navbarSupportedContent">
+         <div className="collapse navbar-collapse bg-dark-subtle ps-2 rounded-2" id="navbarSupportedContent">
      <ul className="navbar-nav ms-auto me-3 mb-lg-0">
         {
           !isLogin? 

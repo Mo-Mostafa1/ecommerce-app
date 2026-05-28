@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 
 export default function AllOrders() {
 
@@ -12,8 +13,7 @@ export default function AllOrders() {
 
     
   </div>
-  <button className='btn btn-dark fw-bold w-50'>Back to Home</button>
-</div>
+  <Link to="/products" className='btn btn-dark fw-bold w-50'>Back to Home</Link></div>
 
     </div>
   )

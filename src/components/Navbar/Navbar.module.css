@@ -1,6 +1,9 @@
 .navbar{
-    background-color: rgb(197, 204, 212);
+    background-color: rgb(206, 211, 218);
     height: 60px;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
 }
 .btn{
     width: 120px;

@@ -40,8 +40,7 @@ export default function Products() {
       setLoding(false)
     
     })
-.catch((error)=>{
-  console.log(error)
+.catch(()=>{ (error => error.response)
   setLoding(false)
 })
     
